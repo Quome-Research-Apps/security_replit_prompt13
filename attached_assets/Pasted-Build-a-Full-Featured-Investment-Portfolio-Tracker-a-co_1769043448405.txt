@@ -1,0 +1,25 @@
+Build a "Full-Featured Investment Portfolio Tracker," a comprehensive, full-stack application for serious investors. This platform will require secure user accounts and a persistent backend to allow users to track their actual investment portfolios in real time. Users will be able to add their holdings (stocks, quantities, and purchase prices), and the system will provide a detailed, live-updating view of their portfolio's value, performance, and allocation. The platform must be secure, reliable, and provide deep analytical insights.
+
+#### System Architecture
+* **Frontend**: A data-heavy dashboard built with a modern framework like React or Vue.
+* **Backend**: A secure RESTful or GraphQL API.
+* **Database**: A database (e.g., PostgreSQL) designed to store user holdings, transaction histories, and user data.
+
+#### Core Features
+* **User Authentication**: Secure signup/login system.
+* **Portfolio & Holdings Management**:
+    * Users can create multiple portfolios (e.g., "Retirement," "Taxable").
+    * In each portfolio, users can add their holdings by specifying the stock ticker, number of shares, and average purchase price.
+* **Real-Time Data Integration**:
+    * The backend must integrate with a real-time stock price API.
+    * The frontend must display the current market value of each holding and the total portfolio value, updating dynamically without needing a page refresh (e.g., via WebSockets or frequent polling).
+* **Performance Analytics**:
+    * The dashboard must show the total profit/loss for each holding and for the overall portfolio.
+    * It should display this information both in dollar amounts and as a percentage return.
+    * A key feature is a "portfolio allocation" chart (e.g., a donut chart) that shows the weight of each holding within the portfolio.
+* **Transaction History**:
+    * Users must be able to log all their buy and sell transactions to maintain an accurate cost basis and performance history.
+
+#### Security Requirements
+* Sensitive financial data must be encrypted at rest and in transit.
+* The API must be secured to ensure users can only ever access their own financial data.
